@@ -1,0 +1,23 @@
+data:
+  clean: "C:/Users/akip/Desktop/tesis/MainCode/data/EEG_all_epochs.npy"
+  eog: "C:/Users/akip/Desktop/tesis/MainCode/data/EOG_all_epochs.npy"
+  emg: "C:/Users/akip/Desktop/tesis/MainCode/data/EMG_all_epochs.npy"
+
+sampling_rate: 256
+
+batch_size: 64
+epochs: 100
+learning_rate: 0.001
+
+snr_levels: [-7, -6, -5, -4, -3, -2, -1, 0, 1, 2]
+
+segment_length: 512
+
+model:
+  hidden_dim: 64
+  nhead: 8
+  transformer_layers: 4
+#   dropout: 0.1
+#   num_classes: 5
+# train_test_split: 0.8
+# random_seed: 42
